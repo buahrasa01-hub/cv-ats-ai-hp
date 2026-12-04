@@ -1,6 +1,8 @@
 # Bikin CV Lolos ATS Pakai AI Gratis dari HP — Tanpa Laptop
 
-Panduan pendamping tutorial YouTube channel **Bu Ah** (@buah2891):
+Panduan pendamping tutorial YouTube channel **Bu Ah** (@buah2891) — tonton videonya: https://youtu.be/nw7K4ow5hlI
+
+Panduan ini:
 membuat CV yang terbaca sistem penyaring otomatis perusahaan (ATS)
 sekaligus meyakinkan manusia, semuanya dari HP, gratis, tanpa laptop.
 
